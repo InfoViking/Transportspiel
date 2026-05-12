@@ -1,0 +1,12 @@
+Im unten beschrieben Ordner liegt eine für das jeweilige Betriebssystem eine Script Datei die einfach das Programm startet.
+Alternativ kann man natürlich auch Manuell via Konsole das Programm starten oder in aus einer Entwicklungsumgebung heraus wenn man
+das Projekt z.B. in Visual Studio öffnet.
+
+-- Windows --
+
+.bat Datei im ordner TransporterSpiel_mit_PyGame ausführen.
+
+
+-- Linux --
+
+.sh Datei im ordner TransporterSpiel_mit_PyGame ausführen.
